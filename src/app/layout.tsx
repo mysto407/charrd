@@ -13,8 +13,11 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Charrd | Premium Dining",
+  title: "Charrd",
   description: "A modern dining experience.",
+  icons: {
+    icon: "/favicon.png",
+  },
 };
 
 export default function RootLayout({
